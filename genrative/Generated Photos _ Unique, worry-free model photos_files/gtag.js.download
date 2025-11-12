@@ -1,0 +1,1 @@
+!function(e,t,a,g,n){e[g]=e[g]||[],e[g].push({"gtm.start":new Date().getTime(),event:"gtm.js"});let r=t.getElementsByTagName(a)[0],s=t.createElement(a);s.async=!0,s.src="https://www.googletagmanager.com/gtm.js?id="+n+("dataLayer"!=g?"&l="+g:""),r.parentNode.insertBefore(s,r)}(window,document,"script","dataLayer","GTM-MJS8DBP");
